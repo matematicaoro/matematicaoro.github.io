@@ -6,6 +6,7 @@ on:
       - 'fumetti/chiara-luca/tavole.json'
       - 'fumetti/chiara-luca/assets/**'
       - 'lezioni/**'
+      - 'laboratorio/**'
       - 'esercizi/**'
       - 'teoria/**'
       - 'schemi/**'

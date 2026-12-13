@@ -154,5 +154,12 @@
     }
   ],
   "teoria": [],
-  "schemi": []
+  "schemi": [],
+  "laboratorio": [
+    {
+      "title": "La corda intorno alla Terra",
+      "url": "laboratorio/corda_terra/index.html",
+      "published_at": "2026-12-13"
+    }
+  ]
 }

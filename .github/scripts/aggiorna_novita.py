@@ -6,7 +6,7 @@ import json,subprocess,pathlib,re,datetime
 ROOT=pathlib.Path('.')
 OUT=ROOT/'novita-sezioni.json'
 old=json.loads(OUT.read_text(encoding='utf-8')) if OUT.exists() else {}
-sections=('lezioni','esercizi','teoria','schemi')
+sections=('lezioni','esercizi','teoria','schemi','laboratorio')
 def first_date(path):
     r=subprocess.run(['git','log','--follow','--diff-filter=A','--format=%aI','--',path],capture_output=True,text=True,check=True)
     dates=[x.strip()[:10] for x in r.stdout.splitlines() if x.strip()]
