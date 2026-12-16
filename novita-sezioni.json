@@ -157,6 +157,11 @@
   "schemi": [],
   "laboratorio": [
     {
+      "title": "Il paradosso del barbiere",
+      "url": "laboratorio/barbiere/index.html",
+      "published_at": "2026-12-16"
+    },
+    {
       "title": "La corda intorno alla Terra",
       "url": "laboratorio/corda_terra/index.html",
       "published_at": "2026-12-13"
