@@ -157,6 +157,11 @@
   "schemi": [],
   "laboratorio": [
     {
+      "title": "Achille e la tartaruga",
+      "url": "laboratorio/achille/index.html",
+      "published_at": "2026-12-17"
+    },
+    {
       "title": "Il paradosso del barbiere",
       "url": "laboratorio/barbiere/index.html",
       "published_at": "2026-12-16"
