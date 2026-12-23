@@ -1,6 +1,11 @@
 {
   "lezioni": [
     {
+      "title": "Il metodo di Cramer 3×3",
+      "url": "lezioni/cramer_3x3/index.html",
+      "published_at": "2026-12-23"
+    },
+    {
       "title": "Ora 1 Dal problema al sistema",
       "url": "lezioni/prezzo-attenzione/index.html",
       "published_at": "2026-11-19"
