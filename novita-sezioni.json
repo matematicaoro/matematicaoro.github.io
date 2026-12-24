@@ -1,6 +1,11 @@
 {
   "lezioni": [
     {
+      "title": "Le disequazioni lineari: confrontare, risolvere, scegliere",
+      "url": "lezioni/disequazioni-lineari/index.html",
+      "published_at": "2026-12-24"
+    },
+    {
       "title": "Il metodo di Cramer 3×3",
       "url": "lezioni/cramer_3x3/index.html",
       "published_at": "2026-12-23"
