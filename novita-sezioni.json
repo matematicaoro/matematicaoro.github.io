@@ -81,7 +81,7 @@
       "published_at": "2026-08-20"
     },
     {
-      "title": "Le Equazioni Lineari",
+      "title": "Le equazioni lineari",
       "url": "lezioni/equazioni-lineari/index.html",
       "published_at": "2026-08-20"
     },
@@ -112,6 +112,11 @@
     }
   ],
   "esercizi": [
+    {
+      "title": "Disequazioni di primo grado e sistemi: esercizi",
+      "url": "esercizi/diseq_Igrado_1/index.html",
+      "published_at": "2026-12-24"
+    },
     {
       "title": "Mcd mcm polinomi",
       "url": "esercizi/MCD_mcm_polinomi/index.html",
