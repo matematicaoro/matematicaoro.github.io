@@ -1,588 +1,188 @@
-<!d
-octype html>
+<!DOCTYPE html>
 <html lang="it">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Chiara e Luca · MatematicaOro</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#071427">
+<title>MatematicaOro</title>
+<link rel="manifest" href="manifest-site.json">
+<link rel="apple-touch-icon" href="MO_logo.png">
 <style>
-:root{--blue:#163f76;--blue2:#0f315c;--gold:#c99b24;--bg:#eef3f8;--panel:#fff;--line:#d8e1eb;--text:#1e2c3c;--muted:#67788e}
-*{box-sizing:border-box}html{scroll-behavior:smooth}
-body{margin:0;background:var(--bg);font-family:Arial,Helvetica,sans-serif;color:var(--text)}
-a{color:inherit}header{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:20}
-.nav{max-width:1180px;margin:auto;padding:11px 18px;display:flex;align-items:center;gap:10px;flex-wrap:wrap}
-.brand{font-weight:900;font-size:1.12rem;margin-right:auto;text-decoration:none}.brand .m{color:var(--blue2)}.brand .o{color:var(--gold)}
-.nav a:not(.brand){text-decoration:none;color:var(--blue);font-weight:700;padding:7px 9px;border-radius:8px}
-.nav a:not(.brand):hover{background:#f4f7fa}
-main{max-width:1180px;margin:auto;padding:28px 18px 50px}
-.hero{display:grid;grid-template-columns:minmax(240px,340px) 1fr;gap:32px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:18px;padding:24px;box-shadow:0 6px 22px rgba(15,49,92,.06)}
-.cover{width:100%;border-radius:12px;display:block;box-shadow:0 8px 22px rgba(15,23,42,.16)}
-.kicker{color:var(--gold);font-weight:800;text-transform:uppercase;letter-spacing:.08em;font-size:.76rem}
-h1{font-family:Georgia,"Times New Roman",serif;color:var(--blue2);font-size:2.35rem;line-height:1.05;margin:7px 0 9px}
-.hero p{color:var(--muted);font-size:1.02rem;line-height:1.55;max-width:720px}
-.hero-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
-.btn{display:inline-block;text-decoration:none;border-radius:9px;padding:10px 14px;font-weight:800}
-.btn-primary{background:var(--blue);color:#fff}.btn-light{border:1px solid var(--line);background:#fff;color:var(--blue)}
-.prologue{margin-top:18px;border-left:4px solid var(--gold);background:#fff8e8;padding:14px 16px;border-radius:0 10px 10px 0}
-.prologue strong{color:var(--blue2)}.prologue a{color:var(--blue);font-weight:800;text-decoration:none}
-.section-title{margin:34px 0 8px;color:var(--blue2);font-family:Georgia,serif;font-size:1.7rem}
-.intro{margin:0 0 18px;color:var(--muted)}
-.level{background:#fff;border:1px solid var(--line);border-radius:13px;margin:12px 0;overflow:hidden}
-.level summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:16px;align-items:center;padding:16px 18px;font-weight:900;color:var(--blue2)}
-.level summary::-webkit-details-marker{display:none}.summary-note{font-size:.78rem;color:var(--muted);font-weight:700}
-.level-body{border-top:1px solid #edf1f5;padding:5px 18px 20px}
-.topic h3{font-size:1rem;color:var(--blue);margin:20px 0 10px}
-.story-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(245px,1fr));gap:11px}
-.story-card{display:grid;grid-template-columns:72px 1fr;gap:11px;align-items:center;text-decoration:none;background:#fbfcfe;border:1px solid #e1e7ee;border-radius:10px;padding:8px;min-height:112px;transition:.15s}
-.story-card:hover{transform:translateY(-1px);border-color:#bac9d9;box-shadow:0 4px 13px rgba(15,49,92,.07)}
-.story-card img{width:72px;height:100px;object-fit:cover;border-radius:6px;background:#fff}
-.story-copy h4{margin:2px 0 4px;font-size:.91rem;line-height:1.18;color:#1d3553}
-.story-copy p{margin:0 0 7px;color:var(--muted);font-size:.76rem;line-height:1.25}
-.story-code{font-size:.67rem;color:var(--gold);font-weight:900;letter-spacing:.05em}
-.badge{font-size:.68rem;font-weight:800;background:#eaf0f7;color:var(--blue);padding:3px 6px;border-radius:999px}
-.coming{background:#f7f9fb;border:1px dashed #cbd6e2;border-radius:9px;padding:18px;color:var(--muted);text-align:center;font-weight:700}
-.narrative{margin-top:30px;background:linear-gradient(135deg,#fff,#fff7e5);border:1px solid #ead9aa;border-radius:14px;padding:18px}
-.narrative h2{font-family:Georgia,serif;color:var(--blue2);margin:0 0 6px}.narrative p{color:var(--muted);margin:0 0 12px}
-.footer{margin-top:42px;padding:22px;text-align:center;color:var(--muted);font-size:.8rem;border-top:1px solid var(--line)}
-@media(max-width:760px){.hero{grid-template-columns:1fr}.hero .cover-wrap{max-width:330px;margin:auto}h1{font-size:2rem}.nav{justify-content:center}.brand{width:100%;text-align:center;margin:0}}
-.start-explanation{margin:16px 0 0!important;color:var(--text)!important;max-width:620px}
-.start-explanation strong{color:var(--blue2)}
-.scroll-invitation{display:inline-flex;align-items:center;margin-top:22px;color:var(--blue);font-weight:700;text-decoration:none;font-size:.93rem;line-height:1.4}
-.scroll-invitation:hover{text-decoration:underline}
-@media(max-width:760px){.scroll-invitation{margin-top:18px}}
-/* Compensa l’altezza reale della testata sticky anche su mobile. */
-:root{--mo-header-height:64px}
-#novita,#storie,#livelli{scroll-margin-top:calc(var(--mo-header-height) + 16px)}
+/* ================================================================
+   MatematicaOro · home page a card
+   Stessa grafica dei laboratori: fondo blu notte, card chiare,
+   miniature su cielo scuro, accenti oro, pulsanti blu.
+   ================================================================ */
+:root{
+  --notte:#071427; --blu:#16365c; --azione:#24588d; --azione-scuro:#1b466f;
+  --azzurro:#c7d6ea; --oro:#d4af37; --oro-chiaro:#e6b451; --oro-testo:#79570b;
+  --testo:#24364a; --tenue:#475569; --linea:#cbd5e1; --fondo:#edf3fa; --carta:#f8fafc;
+  --cuoio:#a8755b; --cuoio-scuro:#725143;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-padding-top:80px}
+body{margin:0;min-height:100vh;display:flex;flex-direction:column;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--testo);line-height:1.55;background:radial-gradient(ellipse at 75% 0%,#1c3863 0,transparent 45%),var(--notte)}
+:focus-visible{outline:3px solid #e0a52e;outline-offset:2px;border-radius:6px}
+.ico{width:1.1em;height:1.1em;flex:none;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+
+/* ---------- Testata ---------- */
+header{position:sticky;top:0;z-index:100;background:#012053;box-shadow:0 2px 16px rgba(0,0,0,.25)}
+.header-inner{max-width:1180px;margin:0 auto;padding:8px 24px;min-height:62px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.brand{flex:none;font:700 1.25rem/1.2 "Trebuchet MS",Verdana,sans-serif;color:#fff;text-decoration:none;white-space:nowrap}.brand span{color:var(--oro)}
+nav{flex:1;justify-content:center}
+.header-logo-link{display:flex;align-items:center;flex:none}
+.header-logo-link img{display:block;height:46px;width:auto}
+nav{display:flex;gap:6px;min-width:0}
+nav a{display:flex;align-items:center;gap:6px;height:36px;padding:0 13px;border-radius:.7rem;border:1px solid #45648f;background:#17355c;color:#fff;text-decoration:none;font-weight:700;font-size:.9rem;white-space:nowrap}
+nav a:hover{background:#28517d}
+
+/* ---------- Contenuto ---------- */
+main{flex:1;width:100%;max-width:1180px;margin:0 auto;padding:26px 24px 48px}
+.intro{color:var(--azzurro);font-size:1.05rem;margin:0 0 22px;text-align:center}
+.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+
+.card{display:flex;flex-direction:column;background:var(--carta);border:1px solid var(--linea);border-radius:1rem;overflow:hidden;box-shadow:0 8px 28px rgba(0,0,0,.25);scroll-margin-top:80px}
+.thumb{display:block;aspect-ratio:16/8;background:radial-gradient(ellipse at center,#1d4069,#071427 72%);overflow:hidden}
+.thumb svg{display:block;width:100%;height:100%}
+.thumb.cover{background:#f7f2e9}
+.thumb.cover img{display:block;width:100%;height:100%;object-fit:cover;object-position:center}
+.thumb:hover svg,.thumb:hover img{filter:brightness(1.06)}
+.card-body{padding:18px 22px 22px;display:flex;flex-direction:column;gap:9px;flex:1}
+.eyebrow{text-transform:uppercase;letter-spacing:.11em;font-weight:800;font-size:.72rem;color:#365b80}
+.card h2{margin:0;font-size:1.45rem;line-height:1.2;letter-spacing:-.02em;color:var(--blu)}
+.card p{margin:0;color:var(--tenue)}
+.tags{display:flex;flex-wrap:wrap;gap:6px}
+.tags span{background:var(--fondo);border:1px solid #c6d5e5;color:var(--blu);border-radius:999px;padding:2px 10px;font-size:.76rem;font-weight:700}
+.tags span.oro{background:#fff3cd;border-color:#e5c86b;color:var(--oro-testo)}
+.btn{display:inline-flex;align-items:center;gap:7px;align-self:flex-start;margin-top:auto;min-height:42px;padding:0 18px;border-radius:.7rem;background:var(--azione);color:#fff;font-weight:700;font-size:.93rem;text-decoration:none}
+.btn:hover{background:var(--azione-scuro)}
+/* scheda dei fumetti: toni caldi */
+.card.comics .eyebrow{color:#8d6b5a}.card.comics h2{color:var(--cuoio-scuro)}
+.card.comics .btn{background:var(--cuoio)}.card.comics .btn:hover{background:#8a5d47}
+
+/* ---------- Novità (riempite anche dagli script del sito) ---------- */
+.mo-news-links{padding:8px 0;border-top:1px dashed var(--linea);border-bottom:1px dashed var(--linea);font-size:.85rem}
+.mo-news-links strong{color:var(--oro-testo);margin-right:6px}
+.mo-news-links .news-items{display:inline-flex;gap:4px 10px;flex-wrap:wrap}
+.mo-news-links a{color:var(--azione);font-weight:700;text-decoration:none}
+.mo-news-links a:hover{text-decoration:underline}
+.mo-news-links .news-empty{color:var(--tenue)}
+.mo-news-banner{display:flex;align-items:center;justify-content:space-between;gap:12px;background:#fff8e9;border:1px solid #e8c77c;border-radius:.8rem;padding:10px 14px}
+.mo-news-banner p{margin:2px 0 0;font-size:.88rem}
+.mo-news-banner a{flex-shrink:0;text-decoration:none;background:var(--cuoio);color:#fff;border-radius:.7rem;padding:7px 13px;font-weight:700;font-size:.85rem}
+.mo-disabled-button{display:inline-block;opacity:.55;cursor:not-allowed;filter:grayscale(.2);pointer-events:none}
+
+/* ---------- Piede ---------- */
+footer{color:#dbe6f5;font-size:.82rem;text-align:center;padding:18px 24px 24px;border-top:1px solid #1d3558}
+footer p{margin:2px 0}
+footer b{color:#fff}footer b span{color:var(--oro)}
+.footer-copy{color:#9fb3cf;font-size:.76rem}
+
+@media (max-width:820px){
+  html{scroll-padding-top:110px}
+  .header-inner{flex-wrap:wrap;gap:6px 12px;padding:8px 12px}
+  .brand{order:1;font-size:1.15rem}
+  .header-logo-link{order:2;margin-left:auto}
+  .header-logo-link img{height:34px}
+  nav{order:3;flex:1 0 100%;width:100%;justify-content:center;flex-wrap:wrap}
+  nav a{height:32px;padding:0 10px;font-size:.83rem}
+  .card{scroll-margin-top:110px}
+}
+@media (max-width:460px){nav{gap:4px}nav a{padding:0 9px}nav a .ico{display:none}}
+@media (max-width:700px){
+  main{padding:18px 12px 36px}
+  .intro{font-size:.95rem;margin-bottom:16px}
+  .cards{grid-template-columns:minmax(0,1fr);gap:16px}
+  .card-body{padding:16px 16px 18px}
+  .card h2{font-size:1.3rem}
+}
 </style>
 </head>
 <body>
-<header><nav class="nav">
-<a class="brand" href="../../index.html"><span class="m">Matematica</span><span class="o">Oro</span></a>
-<a href="../../index.html">Home</a>
-</nav></header>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-libro" viewBox="0 0 24 24"><path d="M3 5.5C3 4.7 3.7 4 4.5 4H10c1.1 0 2 .9 2 2v14c0-.8-.7-1.5-1.5-1.5H4.5c-.8 0-1.5-.7-1.5-1.5z"/><path d="M21 5.5c0-.8-.7-1.5-1.5-1.5H14c-1.1 0-2 .9-2 2v14c0-.8.7-1.5 1.5-1.5h6c.8 0 1.5-.7 1.5-1.5z"/></symbol>
+  <symbol id="i-lampadina" viewBox="0 0 24 24"><path d="M9 18h6M10 21h4"/><path d="M12 3a6 6 0 0 0-3.6 10.8c.7.6 1.1 1.3 1.1 2.2h5c0-.9.4-1.6 1.1-2.2A6 6 0 0 0 12 3z"/></symbol>
+  <symbol id="i-beuta" viewBox="0 0 24 24"><path d="M9 3h6M10 3v6L4.5 18.5A1.7 1.7 0 0 0 6 21h12a1.7 1.7 0 0 0 1.5-2.5L14 9V3"/><path d="M7.5 14h9"/></symbol>
+  <symbol id="i-matita" viewBox="0 0 24 24"><path d="M4 20l1-4L16 5l3 3L8 19z"/><path d="M14 7l3 3"/></symbol>
+  <symbol id="i-freccia" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+</svg>
+
+<header>
+  <div class="header-inner">
+    <a class="brand" href="#">Matematica<span>Oro</span></a>
+    <nav aria-label="Sezioni">
+      <a href="#fumetti"><svg class="ico"><use href="#i-libro"/></svg>Fumetti</a>
+      <a href="#laboratorio"><svg class="ico"><use href="#i-beuta"/></svg>Laboratorio</a>
+      <a href="#lezioni"><svg class="ico"><use href="#i-lampadina"/></svg>Lezioni</a>
+      <a href="#esercizi"><svg class="ico"><use href="#i-matita"/></svg>Esercizi</a>
+    </nav>
+    <a class="logo header-logo-link" href="#" aria-label="MatematicaOro"><img src="Logo_sfondo_blu.png" alt="Logo MatematicaOro"></a>
+  </div>
+</header>
+
 <main>
-<section class="hero">
-  <div class="cover-wrap"><img class="cover" src="assets/copertina-chiara-luca.webp" alt="Copertina Chiara e Luca"></div>
-  <div>
-    <div class="kicker">Collana</div>
-    <h1>Chiara e Luca</h1>
-    <p>Matematica, scuola, amicizia e vita quotidiana. Le tavole sono organizzate per livello e per argomento; i numeri delle tavole sono codici editoriali, non indicano necessariamente l’ordine di lettura.</p>
-    <p class="start-explanation"><strong>Da dove cominciare?</strong> Parti da <em>Il quattro</em>, il prologo che racconta l'origine del rapporto tra Chiara e Luca.</p>
-    <div class="hero-actions">
-      <a class="btn btn-primary" href="viewer.html#001">Inizia la storia →</a>
-    </div>
-    <a class="scroll-invitation" href="#novita" aria-label="Scorri verso il basso per scoprire le tavole">↓ Scorri verso il basso per scoprire e leggere le tavole</a>
+  <p class="intro">Fumetti, lezioni, esercizi e laboratori interattivi per la scuola secondaria di secondo grado</p>
+
+  <div class="cards">
+
+    <!-- FUMETTI -->
+    <article id="fumetti" class="card comics">
+      <a class="thumb cover" href="fumetti/chiara-luca/" aria-label="Apri la collana Chiara e Luca"><img src="fumetti/chiara-luca/copertina.png" alt="Chiara e Luca nel corridoio della scuola: copertina della collana di fumetti MatematicaOro"></a>
+      <div class="card-body">
+        <span class="eyebrow">Impara con le storie</span>
+        <h2>Fumetti didattici</h2>
+        <p>Chiara e Luca, compagni di banco, scoprono la matematica tra lezioni, sfide e momenti di vita quotidiana.</p>
+        <a class="btn" href="fumetti/chiara-luca/">Esplora la collana<svg class="ico"><use href="#i-freccia"/></svg></a>
+      </div>
+    </article>
+
+    <!-- LEZIONI -->
+    <article id="laboratorio" class="card">
+      <a class="thumb cover" href="laboratorio/" aria-label="Vai al Laboratorio"><img src="copertina_lab.png" alt="Due ragazzi al tavolo con un mappamondo, tre porte colorate e un compasso"></a>
+      <div class="card-body">
+        <span class="eyebrow">Sperimenta</span>
+        <h2>Laboratorio</h2>
+        <p>Attività interattive in sette passi: una previsione, un esperimento, una scoperta.</p>
+        <div class="mo-news-links" aria-label="Novità laboratorio" data-mo-section="laboratorio"><strong>Novità</strong><span class="news-empty">Nuove attività nel Laboratorio.</span></div>
+        <a class="btn" href="laboratorio/">Vai al Laboratorio<svg class="ico"><use href="#i-freccia"/></svg></a>
+      </div>
+    </article>
+
+    <!-- LABORATORIO -->
+    <article id="lezioni" class="card">
+      <a class="thumb cover" href="lezioni/" aria-label="Apri le lezioni"><img src="copertina_lez.png" alt="Una lavagna digitale con il grafico della parabola y = x² e un settore circolare"></a>
+      <div class="card-body">
+        <span class="eyebrow">Studia</span>
+        <h2>Lezioni</h2>
+        <p>Lezioni interattive organizzate per classe, dalla prima alla quinta.</p>
+        <div class="tags"><span class="oro">Consigliate!</span></div>
+        <div class="mo-news-links" aria-label="Novità lezioni" data-mo-section="lezioni"><strong>Novità</strong><span class="news-empty">I nuovi materiali saranno segnalati qui con un collegamento diretto.</span></div>
+        <a class="btn" href="lezioni/">Tutte le lezioni<svg class="ico"><use href="#i-freccia"/></svg></a>
+      </div>
+    </article>
+
+    <!-- ESERCIZI -->
+    <article id="esercizi" class="card">
+      <a class="thumb cover" href="esercizi/" aria-label="Apri gli esercizi"><img src="copertina_es.png" alt="Un quaderno aperto con un'equazione risolta e un triangolo rettangolo"></a>
+      <div class="card-body">
+        <span class="eyebrow">Esercitati</span>
+        <h2>Esercizi</h2>
+        <p>Schede di esercizi organizzate per classe, dalla prima alla quinta.</p>
+        <div class="mo-news-links" aria-label="Novità esercizi" data-mo-section="esercizi"><strong>Novità</strong><span class="news-empty">I nuovi materiali saranno segnalati qui con un collegamento diretto.</span></div>
+        <a class="btn" href="esercizi/">Tutti gli esercizi<svg class="ico"><use href="#i-freccia"/></svg></a>
+      </div>
+    </article>
+
   </div>
-</section>
-
-<section class="narrative" id="novita" style="margin-top:20px">
-<h2>✨ Novità · Tavole in evidenza</h2>
-<p>Accedi direttamente alle ultime tavole pubblicate, ordinate per data.</p>
-<div class="hero-actions" data-mo-latest-comics data-catalog="tavole.json" data-viewer="viewer.html"><a class="btn btn-light" href="viewer.html#066">066 · Un gelato, mille possibilità</a><a class="btn btn-light" href="viewer.html#065">065 · Il mistero del codice segreto</a><a class="btn btn-light" href="viewer.html#063">063 · L’ordine fa la differenza</a><a class="btn btn-light" href="viewer.html#064">064 · Un’Italia da costruire</a></div>
-</section>
-<h2 class="section-title" id="livelli">Esplora le tavole</h2>
-<p class="intro">Scegli le storie dedicate alla vita di Chiara e Luca oppure esplora i percorsi matematici organizzati per livello e argomento.</p>
-<details class="level" id="storie">
-  <summary><span>Oltre la matematica</span><span class="summary-note">Contenuti disponibili</span></summary>
-  <div class="level-body">
-  <p class="intro" style="margin:14px 0">Storie di amicizia, scuola e crescita personale, oltre gli argomenti matematici.</p>
-  <div class="story-grid">
-    <a class="story-card" href="viewer.html#041">
-      <img src="thumbs/041.webp" alt="Miniatura: Quello che non si misura" loading="lazy" draggable="false">
-      <div class="story-copy"><div class="story-code">041</div><h4>Quello che non si misura</h4></div>
-    </a>
-    <a class="story-card" href="viewer.html#046">
-      <img src="thumbs/046.webp" alt="Miniatura: La parola data" loading="lazy" draggable="false">
-      <div class="story-copy"><div class="story-code">046</div><h4>La parola data</h4></div>
-    </a>
-    <a class="story-card" href="viewer.html#049">
-      <img src="thumbs/049.webp" alt="Miniatura: Cinque minuti ancora" loading="lazy" draggable="false">
-      <div class="story-copy"><div class="story-code">049</div><h4>Cinque minuti ancora</h4></div>
-    </a>
-    <a class="story-card" href="viewer.html#052">
-      <img src="thumbs/052.webp" alt="Miniatura: Non devi sapere già tutto" loading="lazy" draggable="false">
-      <div class="story-copy"><div class="story-code">052</div><h4>Non devi sapere già tutto</h4></div>
-    </a>
-    <a class="story-card" href="viewer.html#053">
-      <img src="thumbs/053.webp" alt="Miniatura: Non tutto in una volta" loading="lazy" draggable="false">
-      <div class="story-copy"><div class="story-code">053</div><h4>Non tutto in una volta</h4></div>
-    </a>
-    <a class="story-card" href="viewer.html#055">
-      <img src="thumbs/055.webp" alt="Miniatura: Non mollare!" loading="lazy" draggable="false">
-      <div class="story-copy"><div class="story-code">055</div><h4>Non mollare!</h4></div>
-    </a>
-    <a class="story-card" href="viewer.html#058">
-      <img src="thumbs/058.webp" alt="Miniatura: Il posto vuoto" loading="lazy" draggable="false">
-      <div class="story-copy"><div class="story-code">058</div><h4>Il posto vuoto</h4></div>
-    </a>
-    <a class="story-card" href="viewer.html#060">
-      <img src="thumbs/storia-060.webp" alt="Miniatura: Quello che il passato ci lascia" loading="lazy" draggable="false">
-      <div class="story-copy"><div class="story-code">060</div><h4>Quello che il passato ci lascia</h4></div>
-    </a>
-    <a class="story-card" href="viewer.html#061">
-      <img src="thumbs/storia-061.webp" alt="Miniatura: Una voce fuori dal coro" loading="lazy" draggable="false">
-      <div class="story-copy"><div class="story-code">061</div><h4>Una voce fuori dal coro</h4></div>
-    </a>
-      <a class="story-card" href="viewer.html#064"><img src="thumbs/064.webp" alt="Miniatura: Un’Italia da costruire" loading="lazy" draggable="false"><div class="story-copy"><div class="story-code">064</div><h4>Un’Italia da costruire</h4><p>Storia dell’Unità d’Italia · 2 pagine</p></div></a>
-</div>
-  </div>
-</details>
-<details class="level">
-      <summary><span>Livello 1</span><span class="summary-note">Contenuti disponibili</span></summary>
-      <div class="level-body"><div class="topic"><h3>Numeri e calcolo</h3><div class="story-grid"><a class="story-card" href="viewer.html#062"><img src="thumbs/storia-062.webp" alt="Miniatura: Insiemi e operazioni fra insiemi" loading="lazy" draggable="false"><div class="story-copy"><div class="story-code">062</div><h4>Insiemi e operazioni fra insiemi</h4><p>Insiemi, operazioni e prodotto cartesiano</p><span class="badge">Livello 1</span></div></a><a class="story-card" href="viewer.html#002">
-      <img src="thumbs/002.webp" alt="" loading="lazy" draggable="false">
-      <div class="story-copy">
-        <div class="story-code">002</div>
-        <h4>I numeri che contano</h4>
-        <p>Numeri interi</p>
-        <span class="badge">Livello 1</span>
-      </div>
-    </a><a class="story-card" href="viewer.html#003">
-      <img src="thumbs/003.webp" alt="" loading="lazy" draggable="false">
-      <div class="story-copy">
-        <div class="story-code">003</div>
-        <h4>Le potenze dei numeri interi — L’esponente non è un fattore!</h4>
-        <p>Potenze</p>
-        <span class="badge">Livello 1</span>
-      </div>
-    </a><a class="story-card" href="viewer.html#004">
-      <img src="thumbs/004.webp" alt="" loading="lazy" draggable="false">
-      <div class="story-copy">
-        <div class="story-code">004</div>
-        <h4>Le potenze dei numeri interi — Il tranello dei segni</h4>
-        <p>Potenze e segni</p>
-        <span class="badge">Livello 1</span>
-      </div>
-    </a><a class="story-card" href="viewer.html#005">
-      <img src="thumbs/005.webp" alt="" loading="lazy" draggable="false">
-      <div class="story-copy">
-        <div class="story-code">005</div>
-        <h4>Le frazioni</h4>
-        <p>Frazioni</p>
-        <span class="badge">Livello 1</span>
-      </div>
-    </a></div></div><div class="topic"><h3>Algebra</h3><div class="story-grid"><a class="story-card" href="viewer.html#006">
-      <img src="thumbs/006.webp" alt="" loading="lazy" draggable="false">
-      <div class="story-copy">
-        <div class="story-code">006</div>
-        <h4>Monomi — Il detective delle espressioni</h4>
-        <p>Monomi</p>
-        <span class="badge">Livello 1</span>
-      </div>
-    </a><a class="story-card" href="viewer.html#007">
-      <img src="thumbs/007.webp" alt="" loading="lazy" draggable="false">
-      <div class="story-copy">
-        <div class="story-code">007</div>
-        <h4>Monomi — Una passeggiata in paese</h4>
-        <p>Monomi</p>
-        <span class="badge">Livello 1</span>
-      </div>
-    </a><a class="story-card" href="viewer.html#008">
-      <img src="thumbs/008.webp" alt="" loading="lazy" draggable="false">
-      <div class="story-copy">
-        <div class="story-code">008</div>
-        <h4>Il polinomio fantasma</h4>
-        <p>Polinomi</p>
-        <span class="badge">Livello 1</span>
-      </div>
-    </a><a class="story-card" href="viewer.html#009">
-      <img src="thumbs/009.webp" alt="" loading="lazy" draggable="false">
-      <div class="story-copy">
-        <div class="story-code">009</div>
-        <h4>Black Box — La legge nascosta</h4>
-        <p>Polinomi e differenze finite</p>
-        <span class="badge">Livello 1</span>
-      </div>
-    </a><a class="story-card" href="viewer.html#010">
-      <img src="thumbs/010.webp" alt="" loading="lazy" draggable="false">
-      <div class="story-copy">
-        <div class="story-code">010</div>
-        <h4>La cassaforte algebrica — Il quadrato di un binomio</h4>
-        <p>Quadrato di un binomio</p>
-        <span class="badge">Livello 1</span>
-      </div>
-    </a><a class="story-card" href="viewer.html#011">
-      <img src="thumbs/011.webp" alt="" loading="lazy" draggable="false">
-      <div class="story-copy">
-        <div class="story-code">011</div>
-        <h4>Il quadrato mancante</h4>
-        <p>Somma per differenza</p>
-        <span class="badge">Livello 1</span>
-      </div>
-    </a><a class="story-card" href="viewer.html#012">
-      <img src="thumbs/012.webp" alt="" loading="lazy" draggable="false">
-      <div class="story-copy">
-        <div class="story-code">012</div>
-        <h4>Divisione tra polinomi</h4>
-        <p>Divisione tra polinomi</p>
-        <span class="badge">Livello 1</span>
-      </div>
-    </a><a class="story-card" href="viewer.html#013">
-      <img src="thumbs/013.webp" alt="" loading="lazy" draggable="false">
-      <div class="story-copy">
-        <div class="story-code">013</div>
-        <h4>Il resto impossibile</h4>
-        <p>Resto nella divisione tra polinomi</p>
-        <span class="badge">Livello 1</span>
-      </div>
-    </a></div></div><div class="topic"><h3>Equazioni e disequazioni</h3><div class="story-grid"><a class="story-card" href="viewer.html#014">
-      <img src="thumbs/014.webp" alt="" loading="lazy" draggable="false">
-      <div class="story-copy">
-        <div class="story-code">014</div>
-        <h4>L&#x27;equilibrio perfetto</h4>
-        <p>Equazioni lineari</p>
-        <span class="badge">Livello 1</span>
-      </div>
-    </a><a class="story-card" href="viewer.html#015">
-      <img src="thumbs/015.webp" alt="" loading="lazy" draggable="false">
-      <div class="story-copy">
-        <div class="story-code">015</div>
-        <h4>Le equazioni lineari</h4>
-        <p>Equazioni lineari parametriche</p>
-        <span class="badge">Livello 1</span>
-      </div>
-    </a><a class="story-card" href="viewer.html#018">
-      <img src="thumbs/018.webp" alt="" loading="lazy" draggable="false">
-      <div class="story-copy">
-        <div class="story-code">018</div>
-        <h4>Il ponte proibito</h4>
-        <p>Disequazioni fratte</p>
-        <span class="badge">Livello 1</span>
-      </div>
-    </a><a class="story-card" href="viewer.html#019">
-      <img src="thumbs/019.webp" alt="" loading="lazy" draggable="false">
-      <div class="story-copy">
-        <div class="story-code">019</div>
-        <h4>Il divieto nascosto</h4>
-        <p>Disequazioni fratte e C.E.</p>
-        <span class="badge">Livello 1</span>
-      </div>
-    </a><a class="story-card" href="viewer.html#020">
-      <img src="thumbs/020.webp" alt="" loading="lazy" draggable="false">
-      <div class="story-copy">
-        <div class="story-code">020</div>
-        <h4>Il laboratorio dei vincoli</h4>
-        <p>Sistemi di disequazioni</p>
-        <span class="badge">Livello 1</span>
-      </div>
-    </a></div></div><div class="topic"><h3>Geometria</h3><div class="story-grid"><a class="story-card" href="viewer.html#016">
-      <img src="thumbs/016.webp" alt="" loading="lazy" draggable="false">
-      <div class="story-copy">
-        <div class="story-code">016</div>
-        <h4>Gli indizi della congruenza</h4>
-        <p>Criteri di congruenza dei triangoli</p>
-        <span class="badge">Livello 1</span>
-      </div>
-    </a><a class="story-card" href="viewer.html#017">
-      <img src="thumbs/017.webp" alt="" loading="lazy" draggable="false">
-      <div class="story-copy">
-        <div class="story-code">017</div>
-        <h4>A caccia di triangoli congruenti</h4>
-        <p>Congruenza dei triangoli</p>
-        <span class="badge">Livello 1</span>
-      </div>
-    </a><a class="story-card" href="viewer.html#035">
-      <img src="thumbs/035.webp" alt="" loading="lazy" draggable="false">
-      <div class="story-copy">
-        <div class="story-code">035</div>
-        <h4>Il triangolo isoscele</h4>
-        <p>Triangolo isoscele e dimostrazione</p>
-        <span class="badge">Livello 1</span>
-      </div>
-    </a><a class="story-card" href="viewer.html#033">
-      <img src="thumbs/033.webp" alt="" loading="lazy" draggable="false">
-      <div class="story-copy">
-        <div class="story-code">033</div>
-        <h4>Il centro nascosto</h4>
-        <p>Le diagonali del parallelogramma</p>
-        <span class="badge">Livello 1–2</span>
-      </div>
-    </a></div></div></div>
-    </details><details class="level" >
-      <summary><span>Livello 2</span><span class="summary-note">Contenuti disponibili</span></summary>
-      <div class="level-body"><div class="topic"><h3>Numeri e calcolo — Radicali</h3><div class="story-grid"><a class="story-card" href="viewer.html#021">
-      <img src="thumbs/021.webp" alt="" loading="lazy" draggable="false">
-      <div class="story-copy">
-        <div class="story-code">021</div>
-        <h4>Il mondo dei radicali</h4>
-        <p>Radicali: definizione ed esistenza</p>
-        <span class="badge">Livello 2</span>
-      </div>
-    </a><a class="story-card" href="viewer.html#022">
-      <img src="thumbs/022.webp" alt="" loading="lazy" draggable="false">
-      <div class="story-copy">
-        <div class="story-code">022</div>
-        <h4>Il laboratorio dei radicali</h4>
-        <p>Proprietà dei radicali</p>
-        <span class="badge">Livello 2</span>
-      </div>
-    </a><a class="story-card" href="viewer.html#023">
-      <img src="thumbs/023.webp" alt="" loading="lazy" draggable="false">
-      <div class="story-copy">
-        <div class="story-code">023</div>
-        <h4>Fuori o dentro?</h4>
-        <p>Trasformazioni e razionalizzazione</p>
-        <span class="badge">Livello 2</span>
-      </div>
-    </a></div></div><div class="topic"><h3>Equazioni e disequazioni</h3><div class="story-grid"><a class="story-card" href="viewer.html#024">
-      <img src="thumbs/024.webp" alt="" loading="lazy" draggable="false">
-      <div class="story-copy">
-        <div class="story-code">024</div>
-        <h4>Le equazioni di secondo grado</h4>
-        <p>Equazioni di secondo grado</p>
-        <span class="badge">Livello 2</span>
-      </div>
-    </a><a class="story-card" href="viewer.html#031">
-      <img src="thumbs/031.webp" alt="" loading="lazy" draggable="false">
-      <div class="story-copy">
-        <div class="story-code">031</div>
-        <h4>Il salto giusto</h4>
-        <p>Disequazioni di secondo grado</p>
-        <span class="badge">Livello 2</span>
-      </div>
-    </a><a class="story-card" href="viewer.html#032">
-      <img src="thumbs/032.webp" alt="" loading="lazy" draggable="false">
-      <div class="story-copy">
-        <div class="story-code">032</div>
-        <h4>Il reticolo</h4>
-        <p>Disequazioni di grado superiore al secondo</p>
-        <span class="badge">Livello 2</span>
-      </div>
-    </a><a class="story-card" href="viewer.html#056">
-      <img src="thumbs/056.webp" alt="Il sentiero dei segni" loading="lazy" draggable="false">
-      <div class="story-copy">
-        <div class="story-code">056</div>
-        <h4>Il sentiero dei segni</h4>
-        <p>Disequazioni prodotto e studio dei segni</p>
-        <span class="badge">Livello 2</span>
-      </div>
-    </a></div></div><div class="topic"><h3>Geometria</h3><div class="story-grid"><a class="story-card" href="viewer.html#029">
-      <img src="thumbs/029.webp" alt="" loading="lazy" draggable="false">
-      <div class="story-copy">
-        <div class="story-code">029</div>
-        <h4>Il sentiero delle proporzioni</h4>
-        <p>Similitudine, scale e proporzioni</p>
-        <span class="badge">Livello 2</span>
-      </div>
-    </a><a class="story-card" href="viewer.html#034">
-      <img src="thumbs/034.webp" alt="" loading="lazy" draggable="false">
-      <div class="story-copy">
-        <div class="story-code">034</div>
-        <h4>Gli angoli alla circonferenza</h4>
-        <p>Angoli alla circonferenza</p>
-        <span class="badge">Livello 2</span>
-      </div>
-    </a></div></div><div class="topic"><h3>Geometria analitica</h3><div class="story-grid"><a class="story-card" href="viewer.html#037">
-      <img src="thumbs/037.webp" alt="" loading="lazy" draggable="false">
-      <div class="story-copy">
-        <div class="story-code">037</div>
-        <h4>La distanza che non si vede</h4>
-        <p>Distanza tra due punti</p>
-        <span class="badge">Livello 2</span>
-      </div>
-    </a><a class="story-card" href="viewer.html#036">
-      <img src="thumbs/036.webp" alt="" loading="lazy" draggable="false">
-      <div class="story-copy">
-        <div class="story-code">036</div>
-        <h4>Il punto più vicino</h4>
-        <p>Distanza di un punto da una retta</p>
-        <span class="badge">Livello 2</span>
-      </div>
-    </a><a class="story-card" href="viewer.html#026">
-      <img src="thumbs/026.webp" alt="" loading="lazy" draggable="false">
-      <div class="story-copy">
-        <div class="story-code">026</div>
-        <h4>Quanto è ripida?</h4>
-        <p>Coefficiente angolare</p>
-        <span class="badge">Livello 2</span>
-      </div>
-    </a><a class="story-card" href="viewer.html#025">
-      <img src="thumbs/025.webp" alt="" loading="lazy" draggable="false">
-      <div class="story-copy">
-        <div class="story-code">025</div>
-        <h4>La traiettoria perfetta</h4>
-        <p>Parabola</p>
-        <span class="badge">Livello 2</span>
-      </div>
-    </a></div></div><div class="topic"><h3>Funzioni e modelli</h3><div class="story-grid"><a class="story-card" href="viewer.html#027">
-      <img src="thumbs/027.webp" alt="" loading="lazy" draggable="false">
-      <div class="story-copy">
-        <div class="story-code">027</div>
-        <h4>Due avventure, due rette</h4>
-        <p>Modelli lineari e intersezione</p>
-        <span class="badge">Livello 2</span>
-      </div>
-    </a><a class="story-card" href="viewer.html#028">
-      <img src="thumbs/028.webp" alt="" loading="lazy" draggable="false">
-      <div class="story-copy">
-        <div class="story-code">028</div>
-        <h4>Spazio, tempo, coraggio</h4>
-        <p>Proporzionalità diretta e velocità media</p>
-        <span class="badge">Livello 2</span>
-      </div>
-    </a></div></div><div class="topic"><h3>Probabilità e statistica</h3><div class="story-grid"><a class="story-card" href="viewer.html#030">
-      <img src="thumbs/030.webp" alt="" loading="lazy" draggable="false">
-      <div class="story-copy">
-        <div class="story-code">030</div>
-        <h4>Il tiro giusto</h4>
-        <p>Probabilità con uno e due dadi</p>
-        <span class="badge">Livello 2</span>
-      </div>
-    </a><a class="story-card" href="viewer.html#048">
-      <img src="thumbs/048.webp" alt="" loading="lazy" draggable="false">
-      <div class="story-copy">
-        <div class="story-code">048</div>
-        <h4>Gli stessi numeri</h4>
-        <p>Lettura critica di grafici e scale</p>
-        <span class="badge">Livello 2</span>
-      </div>
-    </a></div></div></div>
-    </details><details class="level" >
-      <summary><span>Livello 3</span><span class="summary-note">Contenuti disponibili</span></summary>
-      <div class="level-body"><div class="topic"><h3>Geometria analitica</h3><div class="story-grid"><a class="story-card" href="viewer.html#039">
-      <img src="thumbs/039.webp" alt="" loading="lazy" draggable="false">
-      <div class="story-copy">
-        <div class="story-code">039</div>
-        <h4>La ruota delle coordinate</h4>
-        <p>Circonferenza nel piano cartesiano</p>
-        <span class="badge">Livello 3</span>
-      </div>
-    </a><a class="story-card" href="viewer.html#040">
-      <img src="thumbs/040.webp" alt="" loading="lazy" draggable="false">
-      <div class="story-copy">
-        <div class="story-code">040</div>
-        <h4>Quanto passa vicino?</h4>
-        <p>Posizione reciproca retta-circonferenza</p>
-        <span class="badge">Livello 3</span>
-      </div>
-    </a><a class="story-card" href="viewer.html#038">
-      <img src="thumbs/038.webp" alt="" loading="lazy" draggable="false">
-      <div class="story-copy">
-        <div class="story-code">038</div>
-        <h4>Due punti, un solo giardino</h4>
-        <p>Ellisse</p>
-        <span class="badge">Livello 3</span>
-      </div>
-    </a></div></div></div>
-    </details><details class="level" >
-      <summary><span>Livello 4</span><span class="summary-note">Contenuti disponibili</span></summary>
-      <div class="level-body">
-        <div class="topic"><h3>Esponenziali e logaritmi</h3><div class="story-grid"><a class="story-card" href="viewer.html#045">
-      <img src="thumbs/045.webp" alt="" loading="lazy" draggable="false">
-      <div class="story-copy">
-        <div class="story-code">045</div>
-        <h4>Il numero nascosto</h4>
-        <p>Definizione di logaritmo</p>
-        <span class="badge">Livello 4</span>
-      </div>
-    </a><a class="story-card" href="viewer.html#047">
-      <img src="thumbs/047.webp" alt="" loading="lazy" draggable="false">
-      <div class="story-copy">
-        <div class="story-code">047</div>
-        <h4>Il logaritmo nascosto</h4>
-        <p>Equazioni logaritmiche e condizioni di esistenza</p>
-        <span class="badge">Livello 4</span>
-      </div>
-    </a></div></div>
-        <div class="topic"><h3>Calcolo combinatorio</h3><div class="story-grid"><a class="story-card" href="viewer.html#063">
-      <img src="thumbs/063.webp" alt="" loading="lazy" draggable="false">
-      <div class="story-copy">
-        <div class="story-code">063</div>
-        <h4>L’ordine fa la differenza</h4>
-        <p>Disposizioni e combinazioni semplici</p>
-        <span class="badge">Livello 4</span>
-      </div>
-    </a><a class="story-card" href="viewer.html#065">
-      <img src="thumbs/065.webp" alt="" loading="lazy" draggable="false">
-      <div class="story-copy">
-        <div class="story-code">065</div>
-        <h4>Il mistero del codice segreto</h4>
-        <p>Disposizioni con ripetizione</p>
-        <span class="badge">Livello 4</span>
-      </div>
-    </a><a class="story-card" href="viewer.html#066">
-      <img src="thumbs/066.webp" alt="" loading="lazy" draggable="false">
-      <div class="story-copy">
-        <div class="story-code">066</div>
-        <h4>Un gelato, mille possibilità</h4>
-        <p>Combinazioni con ripetizione</p>
-        <span class="badge">Livello 4</span>
-      </div>
-    </a></div></div>
-        <div class="topic"><h3>Goniometria e trigonometria</h3><div class="story-grid"><a class="story-card" href="viewer.html#050">
-      <img src="thumbs/050.webp" alt="" loading="lazy" draggable="false">
-      <div class="story-copy">
-        <div class="story-code">050</div>
-        <h4>Dove sarà tra un quarto di giro?</h4>
-        <p>Angoli e coordinate sulla circonferenza goniometrica</p>
-        <span class="badge">Livello 4</span>
-      </div>
-    </a></div></div>
-      </div>
-    </details><details class="level" >
-      <summary><span>Livello 5</span><span class="summary-note">Contenuti disponibili</span></summary>
-      <div class="level-body"><div class="topic"><h3>Analisi — Limiti</h3><div class="story-grid"><a class="story-card" href="viewer.html#042">
-      <img src="thumbs/042.webp" alt="" loading="lazy" draggable="false">
-      <div class="story-copy">
-        <div class="story-code">042</div>
-        <h4>Sempre più vicino</h4>
-        <p>Introduzione al concetto di limite</p>
-        <span class="badge">Livello 5</span>
-      </div>
-    </a><a class="story-card" href="viewer.html#043">
-      <img src="thumbs/043.webp" alt="" loading="lazy" draggable="false">
-      <div class="story-copy">
-        <div class="story-code">043</div>
-        <h4>Da destra o da sinistra?</h4>
-        <p>Limiti unilateri</p>
-        <span class="badge">Livello 5</span>
-      </div>
-    </a><a class="story-card" href="viewer.html#044">
-      <img src="thumbs/044.webp" alt="" loading="lazy" draggable="false">
-      <div class="story-copy">
-        <div class="story-code">044</div>
-        <h4>Il punto che manca</h4>
-        <p>Limite e discontinuità eliminabile</p>
-        <span class="badge">Livello 5</span>
-      </div>
-    </a><a class="story-card" href="viewer.html#051">
-      <img src="thumbs/051.webp" alt="" loading="lazy" draggable="false">
-      <div class="story-copy">
-        <div class="story-code">051</div>
-        <h4>L'istante che sfugge</h4>
-        <p>Dalla velocità media alla velocità istantanea</p>
-        <span class="badge">Livello 5</span>
-      </div>
-    </a><a class="story-card" href="viewer.html#054">
-      <img src="thumbs/054.webp" alt="" loading="lazy" draggable="false">
-      <div class="story-copy">
-        <div class="story-code">054</div>
-        <h4>Derivare senza fare danni</h4>
-        <p>Regole di derivazione</p>
-        <span class="badge">Livello 5</span>
-      </div>
-    </a></div></div></div>
-    </details>
-
-
-
-<div class="footer">Autori: M. Prandelli · I. Castellari &nbsp; · &nbsp; Distribuito con licenza Creative Commons BY-NC-ND 4.0 &nbsp; · &nbsp; © 2026 MatematicaOro</div>
 </main>
-<script defer src="../../novita-tavole.js"></script>
-<script>
-(function(){
-  const header=document.querySelector('body > header');
-  if(!header)return;
-  const update=()=>document.documentElement.style.setProperty('--mo-header-height',header.getBoundingClientRect().height+'px');
-  update();
-  window.addEventListener('resize',update,{passive:true});
-  if('ResizeObserver' in window)new ResizeObserver(update).observe(header);
-  window.addEventListener('load',()=>{
-    update();
-    if(['#novita','#storie','#livelli'].includes(location.hash)){
-      document.querySelector(location.hash)?.scrollIntoView();
-    }
-  });
-})();
-</script>
-</body></html>
+
+<footer>
+  <p><b>Matematica<span>Oro</span></b> · M. Prandelli – Docente di matematica, laurea in Matematica, PhD in Matematica pura e applicata.</p>
+  <p class="footer-copy">© 2026 — MatematicaOro · Licenza Creative Commons Attribuzione-NonCommerciale-NonOpereDerivate 4.0 Internazionale</p>
+</footer>
+
+<script defer src="novita-tavole.js"></script>
+<script defer src="novita-sezioni.js"></script>
+</body>
+</html>
