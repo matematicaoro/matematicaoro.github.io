@@ -514,5 +514,15 @@
       "assets/tavola065_69d2c431d0.webp"
     ],
     "published_at": "2026-12-30"
+  },
+  {
+    "id": "066",
+    "title": "Un gelato, mille possibilità",
+    "subtitle": "Le combinazioni con ripetizione.",
+    "pages": [
+      "assets/tavola066a_6aae6fe132.webp",
+      "assets/tavola066b_b0c1205218.webp"
+    ],
+    "published_at": "2026-12-31"
   }
 ]
