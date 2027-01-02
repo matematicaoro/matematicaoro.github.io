@@ -32,7 +32,7 @@
 'use strict';
 const $=id=>document.getElementById(id), viewer=$('viewer'), chooser=$('chooser'), thumbs=$('thumbs');
 // Static first issue for local previews where file:// prevents fetching JSON.
-const fallback=[{id:'A2-001',title:'Campi conservativi: la fisica secondo Silver',subtitle:'Perché il giro lungo non cambia il lavoro',pages:['assets/A2-001.webp'],thumb:'assets/A2-001-thumb.webp'}];
+const fallback=[{id:'A2-001',title:'Il giro lungo non conta',subtitle:'Campi conservativi: la fisica secondo Silver',pages:['assets/A2-001.webp'],thumb:'assets/A2-001-thumb.webp'}];
 let items=[],idx=0,mode='width',scale=1,renderSeq=0;
 const controls=['prev','prev2','next','next2','fitWidth','fitPage','zoomOut','zoomLabel','zoomIn','mini'];
 function safeHash(){try{return decodeURIComponent(location.hash.slice(1));}catch(e){return location.hash.slice(1)}}
