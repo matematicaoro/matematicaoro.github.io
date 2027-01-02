@@ -5,7 +5,6 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#071427">
 <title>MatematicaOro</title>
-<link rel="manifest" href="manifest-site.json">
 <link rel="apple-touch-icon" href="MO_logo.png">
 <style>
 /* ================================================================
@@ -51,6 +50,7 @@ main{flex:1;width:100%;max-width:1180px;margin:0 auto;padding:26px 24px 48px}
 .eyebrow{text-transform:uppercase;letter-spacing:.11em;font-weight:800;font-size:.72rem;color:#365b80}
 .card h2{margin:0;font-size:1.45rem;line-height:1.2;letter-spacing:-.02em;color:var(--blu)}
 .card p{margin:0;color:var(--tenue)}
+.card-title-link{color:inherit;text-decoration:none}.card-title-link:hover{text-decoration:underline}
 .tags{display:flex;flex-wrap:wrap;gap:6px}
 .tags span{background:var(--fondo);border:1px solid #c6d5e5;color:var(--blu);border-radius:999px;padding:2px 10px;font-size:.76rem;font-weight:700}
 .tags span.oro{background:#fff3cd;border-color:#e5c86b;color:var(--oro-testo)}
@@ -112,7 +112,7 @@ footer b{color:#fff}footer b span{color:var(--oro)}
   <div class="header-inner">
     <a class="brand" href="#">Matematica<span>Oro</span></a>
     <nav aria-label="Sezioni">
-      <a href="#fumetti"><svg class="ico"><use href="#i-libro"/></svg>Fumetti</a>
+      <a href="fumetti/"><svg class="ico"><use href="#i-libro"/></svg>Fumetti</a>
       <a href="#laboratorio"><svg class="ico"><use href="#i-beuta"/></svg>Laboratorio</a>
       <a href="#lezioni"><svg class="ico"><use href="#i-lampadina"/></svg>Lezioni</a>
       <a href="#esercizi"><svg class="ico"><use href="#i-matita"/></svg>Esercizi</a>
@@ -122,18 +122,19 @@ footer b{color:#fff}footer b span{color:var(--oro)}
 </header>
 
 <main>
-  <p class="intro">Fumetti, lezioni, esercizi e laboratori interattivi per la scuola secondaria di secondo grado</p>
+  <p class="intro">Fumetti, lezioni, esercizi e laboratori interattivi per la scuola secondaria di secondo grado e l’università</p>
 
   <div class="cards">
 
     <!-- FUMETTI -->
     <article id="fumetti" class="card comics">
-      <a class="thumb cover" href="fumetti/chiara-luca/" aria-label="Apri la collana Chiara e Luca"><img src="fumetti/chiara-luca/copertina.png" alt="Chiara e Luca nel corridoio della scuola: copertina della collana di fumetti MatematicaOro"></a>
+      <a class="thumb cover" href="fumetti/" aria-label="Esplora tutte le collane a fumetti"><img src="copertina_fum.webp" alt="Albo a fumetti aperto sulle vignette di Chiara e Luca e Silver" width="1774" height="887"></a>
       <div class="card-body">
         <span class="eyebrow">Impara con le storie</span>
-        <h2>Fumetti didattici</h2>
-        <p>Chiara e Luca, compagni di banco, scoprono la matematica tra lezioni, sfide e momenti di vita quotidiana.</p>
-        <a class="btn" href="fumetti/chiara-luca/">Esplora la collana<svg class="ico"><use href="#i-freccia"/></svg></a>
+        <h2><a class="card-title-link" href="fumetti/">Fumetti</a></h2>
+        <p>Storie a fumetti per scoprire la matematica, dalla scuola secondaria all’università. Esplora le collane di MatematicaOro.</p>
+        <div class="mo-news-links" aria-label="Novità fumetti" data-mo-news-comics><strong>Novità</strong><span class="news-items"><a href="fumetti/analisi2-silver/viewer.html#A2-001">Analisi 2 secondo Silver · Campi conservativi</a></span></div>
+        <a class="btn" href="fumetti/">Esplora le collane<svg class="ico"><use href="#i-freccia"/></svg></a>
       </div>
     </article>
 
@@ -179,10 +180,10 @@ footer b{color:#fff}footer b span{color:var(--oro)}
 
 <footer>
   <p><b>Matematica<span>Oro</span></b> · M. Prandelli – Docente di matematica, laurea in Matematica, PhD in Matematica pura e applicata.</p>
-  <p class="footer-copy">© 2026 — MatematicaOro · Licenza Creative Commons Attribuzione-NonCommerciale-NonOpereDerivate 4.0 Internazionale</p>
+  <p class="footer-copy">© 2027 — MatematicaOro · Licenza Creative Commons Attribuzione-NonCommerciale-NonOpereDerivate 4.0 Internazionale</p>
 </footer>
 
-<script defer src="novita-tavole.js"></script>
+<script defer src="novita-fumetti.js"></script>
 <script defer src="novita-sezioni.js"></script>
 </body>
 </html>

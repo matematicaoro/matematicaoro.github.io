@@ -1,0 +1,22 @@
+[
+  {
+    "id": "chiara-luca",
+    "title": "Chiara e Luca",
+    "subtitle": "La matematica diventa una storia",
+    "audience": "Scuola secondaria",
+    "cover": "chiara-luca/assets/copertina-chiara-luca.webp",
+    "href": "chiara-luca/",
+    "catalog": "chiara-luca/tavole.json",
+    "viewer": "chiara-luca/viewer.html"
+  },
+  {
+    "id": "analisi2-silver",
+    "title": "Analisi 2 secondo Silver",
+    "subtitle": "La matematica oltre una dimensione",
+    "audience": "Università",
+    "cover": "analisi2-silver/assets/copertina_2.webp",
+    "href": "analisi2-silver/",
+    "catalog": "analisi2-silver/tavole.json",
+    "viewer": "analisi2-silver/viewer.html"
+  }
+]

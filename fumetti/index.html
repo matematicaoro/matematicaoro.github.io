@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#071427">
+<title>Fumetti · MatematicaOro</title>
+<link rel="icon" href="../MO_logo.png">
+<style>
+:root{--notte:#071427;--blu:#16365c;--azione:#24588d;--oro:#d4af37;--oro-testo:#79570b;--azzurro:#c7d6ea;--testo:#24364a;--tenue:#475569;--linea:#cbd5e1;--carta:#f8fafc}
+*,*::before,*::after{box-sizing:border-box}body{margin:0;min-height:100vh;display:flex;flex-direction:column;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--testo);line-height:1.55;background:radial-gradient(ellipse at 75% 0%,#1c3863 0,transparent 45%),var(--notte)}
+:focus-visible{outline:3px solid #e0a52e;outline-offset:3px;border-radius:6px}header{position:sticky;top:0;z-index:10;background:#012053;box-shadow:0 2px 16px #0004}.header-inner{max-width:1180px;margin:auto;padding:8px 24px;min-height:62px;display:flex;align-items:center;justify-content:space-between;gap:14px}.brand{font:700 1.25rem/1.2 "Trebuchet MS",Verdana,sans-serif;color:#fff;text-decoration:none;white-space:nowrap}.brand span{color:var(--oro)}.header-logo img{height:46px;width:auto;display:block}.home{background:#17355c;border:1px solid #45648f;border-radius:.7rem;padding:7px 13px;color:white;font-weight:700;text-decoration:none}.home:hover{background:#28517d}
+main{flex:1;max-width:1180px;width:100%;margin:auto;padding:30px 24px 48px}h1{font-size:clamp(1.7rem,3vw,2.4rem);line-height:1.15;letter-spacing:-.02em;color:white;text-align:center;margin:0 0 25px}.collection-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}.collection-card{display:grid;grid-template-columns:minmax(0,46%) minmax(0,1fr);align-items:center;gap:18px;background:var(--carta);border:1px solid var(--linea);border-radius:1rem;text-decoration:none;color:var(--testo);padding:16px;box-shadow:0 8px 28px #0004;transition:box-shadow .16s,background .16s}.collection-card:hover{background:#fff;box-shadow:0 10px 32px #0006}.collection-cover{display:block;width:100%;height:auto;aspect-ratio:2/3;object-fit:contain;box-shadow:0 4px 14px #0003;border-radius:7px}.collection-copy{min-width:0;display:flex;flex-direction:column;align-items:flex-start;gap:9px}.audience{color:var(--oro-testo);font-size:.77rem;font-weight:750}.collection-copy h2{color:var(--blu);font-size:clamp(1.18rem,2vw,1.55rem);line-height:1.2;margin:0;overflow-wrap:break-word}.collection-copy p{color:var(--tenue);margin:0}.collection-button{background:var(--azione);color:#fff;border-radius:.7rem;padding:9px 13px;font-size:.88rem;font-weight:700;margin-top:8px}.collection-card:hover .collection-button{background:#183f6d}.news{margin-top:24px;padding:14px 18px;background:#fff8e9;border:1px solid #e8c77c;border-radius:.9rem}.news strong{display:block;color:var(--oro-testo);margin-bottom:5px}.news-items{display:flex;flex-wrap:wrap;gap:6px 16px}.news-items a{color:var(--azione);font-size:.9rem;font-weight:700;text-decoration:none}.news-items a:hover{text-decoration:underline}footer{color:#dbe6f5;font-size:.82rem;text-align:center;padding:18px 24px;border-top:1px solid #1d3558}footer p{margin:3px}footer b{color:#fff}footer b span{color:var(--oro)}.copyright{color:#9fb3cf;font-size:.76rem}
+@media(max-width:850px){.collection-grid{grid-template-columns:minmax(0,1fr);max-width:600px;margin:auto}.collection-card{grid-template-columns:minmax(0,37%) minmax(0,1fr)}}
+@media(max-width:480px){main{padding:21px 12px 32px}.header-inner{padding:8px 12px;gap:8px}.brand{font-size:1.08rem}.header-logo img{height:32px}.collection-card{padding:11px;gap:12px;grid-template-columns:minmax(0,42%) minmax(0,1fr)}.collection-copy p{font-size:.86rem}.collection-button{padding:8px 10px;font-size:.81rem}.collection-copy{gap:7px}}
+</style>
+</head>
+<body>
+<header><div class="header-inner"><a class="brand" href="../index.html">Matematica<span>Oro</span></a><a class="home" href="../index.html">⌂ Home</a><a class="header-logo" href="../index.html" aria-label="MatematicaOro"><img src="../Logo_sfondo_blu.png" alt="Logo MatematicaOro"></a></div></header>
+<main>
+<h1>Le collane a fumetti</h1>
+<div class="collection-grid" data-mo-collane>
+<a class="collection-card" href="chiara-luca/" aria-label="Apri la collana Chiara e Luca"><img class="collection-cover" src="chiara-luca/assets/copertina-chiara-luca.webp" alt="Copertina: Chiara e Luca" width="1024" height="1536"><div class="collection-copy"><span class="audience">Scuola secondaria</span><h2>Chiara e Luca</h2><p>La matematica diventa una storia</p><span class="collection-button">Apri la collana →</span></div></a>
+<a class="collection-card" href="analisi2-silver/" aria-label="Apri la collana Analisi 2 secondo Silver"><img class="collection-cover" src="analisi2-silver/assets/copertina_2.webp" alt="Copertina: Analisi 2 secondo Silver" width="1024" height="1536"><div class="collection-copy"><span class="audience">Università</span><h2>Analisi 2 secondo Silver</h2><p>La matematica oltre una dimensione</p><span class="collection-button">Apri la collana →</span></div></a>
+</div>
+<div class="news" data-mo-news-comics aria-label="Ultime tavole pubblicate"><strong>Novità</strong><div class="news-items"><a href="analisi2-silver/viewer.html#A2-001">Analisi 2 secondo Silver · Campi conservativi</a></div></div>
+</main>
+<footer><p><b>Matematica<span>Oro</span></b> · M. Prandelli</p><p class="copyright">© 2027 — MatematicaOro · Licenza CC BY-NC-ND 4.0 · matematicaoro.github.io</p></footer>
+<script defer src="../novita-fumetti.js"></script>
+</body>
+</html>
